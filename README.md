@@ -1261,6 +1261,7 @@ Update Time, five active automations, webhooks.
   * [freedns.afraid.org](https://freedns.afraid.org/) - Free DNS hosting. Also, provide free subdomains based on numerous public user [contributed domains](https://freedns.afraid.org/domain/registry/). Get free subdomains from the "Subdomains" menu after signing up.
   * [Glauca](https://docs.glauca.digital/hexdns/) - Free DNS hosting for up to 3 domains and DNSSEC support
   * [Hetzner](https://www.hetzner.com/dns-console) - Free DNS hosting from Hetzner with API support.
+  * [HostuxDNS](https://dns.hostux.net) - Free public recursive DNS resolver with DoH, DoH3, DoT and DoQ, DNSSEC validation, 4 profiles (one unfiltered) and customizable filtering with 30 blocklists. No account required, no query quota, no persistent DNS query logs.
   * [huaweicloud.com](https://www.huaweicloud.com/intl/en-us/product/dns.html) - Free DNS hosting by Huawei
   * [luadns.com](https://www.luadns.com/) - Free DNS hosting, three domains, all features with reasonable limits
   * [namecheap.com](https://www.namecheap.com/domains/freedns/) - Free DNS. No limit on the number of domains
