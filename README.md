@@ -1,3 +1,4 @@
+<img width="1022" height="353" alt="image" src="https://github.com/user-attachments/assets/06e03414-4104-44d2-9913-2a53eb6762ff" />
 # free-for.dev
 
 Developers and open-source authors now have many services offering free tiers, but finding them all takes time to make informed decisions.
@@ -1646,7 +1647,7 @@ Update Time, five active automations, webhooks.
   * [TraceLog](https://tracelog.io/) - AI Analytics for E-commerce. Ask questions in natural language about your analytics, get actionable recommendations and grow your revenue with AI-powered insights. Free for up to 10k events per month.
   * [Trackingplan](https://www.trackingplan.com/) - Automatically detect digital analytics, marketing data and pixels issues, maintain up-to-date tracking plans, and foster seamless collaboration. Deploy it to your production environment with real traffic or add analytics coverage to your regression tests without writing code.
   * [TrackWith Dicloud](https://dicloud.net/trackwith-privacy-focused-analytics/) - Free lightweight privacy-focused alternative to Google Analytics. Unlimited pageviews, unlimited visitor, unlimited page heatmaps & goal tracking. Free for up to 3 domains and 600 session replay per domain.
-  * [TruVisits.app](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention.
+  * [TruVisits](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention.
   * [Umami](https://umami.is/) - Simple, fast, privacy-focused, open-source alternative to Google Analytics.
 
 **[⬆️ Back to Top](#table-of-contents)**
