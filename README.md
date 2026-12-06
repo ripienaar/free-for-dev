@@ -1,4 +1,3 @@
-<img width="1022" height="353" alt="image" src="https://github.com/user-attachments/assets/06e03414-4104-44d2-9913-2a53eb6762ff" />
 # free-for.dev
 
 Developers and open-source authors now have many services offering free tiers, but finding them all takes time to make informed decisions.
