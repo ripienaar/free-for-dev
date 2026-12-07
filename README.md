@@ -894,7 +894,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
   * [algolia.com](https://www.algolia.com/) - Hosted search solution with typo-tolerance, relevance, and UI libraries to easily create search experiences. The free "Build" plan includes 1M documents and 10K searches/month. Also offers [developer documentation search](https://docsearch.algolia.com/) for free.
   * [bonsai.io](https://bonsai.io/) - Free 1 GB memory and 1 GB storage
-  * [queryra.com](https://queryra.com/?ref=free-for-dev) - Hosted AI search that understands what people mean. Use the REST API or the WordPress/WooCommerce plugin, no OpenAI key required. Free plan: 100 searches a month, up to 10,000 records, no credit card.
+  * [queryra.com](https://queryra.com/) - Hosted AI search that understands what people mean. Use the REST API or the WordPress/WooCommerce plugin, no OpenAI key required. Free plan: 100 searches a month, up to 10,000 records, no credit card.
   * [searchly.com](https://www.searchly.com/) - Free 2 indices and 20 MB storage
 
 **[⬆️ Back to Top](#table-of-contents)**
