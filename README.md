@@ -1044,6 +1044,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [Fontsensei](https://fontsensei.com/) - Opensourced Google fonts tagged by users. With CJK (Chinese,Japanese, Korean) font tags.
   * [Fontshare](https://www.fontshare.com/) - is a free fonts service. It’s a growing collection of professional-grade fonts, 100% free for personal and commercial use.
   * [Google Fonts](https://fonts.google.com/) - Many free fonts are easy and quick to install on a website via a download or a link to Google's CDN.
+  * [DafontStyle](https://dafontstyle.io) - Free library of 13,000+ fonts with live custom-text preview, character maps, real-world font mockups, and TTF/OTF downloads. Includes a free online [font converter](https://font-converter.dafontstyle.io/) (TTF, OTF, WOFF, WOFF2) and [HF Photo Editor](https://hf-photo-editor.dafontstyle.io/), a browser-based editor for designing with fonts. No signup required.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
