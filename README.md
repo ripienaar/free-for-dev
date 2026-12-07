@@ -1175,7 +1175,9 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 **[⬆️ Back to Top](#table-of-contents)**
 
-## BaaS
+## BaaS* 
+* [SyncBackup](https://voltage-plains-competitive-holdem.trycloudflare.com) — 32-byte real-time state sync and instant persistent backup API + free zero-login Magic Board.
+
 
   * [Activepieces](https://www.activepieces.com) - Build automation flows to connect several apps together in your app's backend. For example, send a Slack message or add a Google Sheet row when an event fires in your app. Free up to 5,000 tasks per month.
   * [back4app.com](https://www.back4app.com) - Back4App is an easy-to-use, flexible and scalable backend based on Parse Platform.
