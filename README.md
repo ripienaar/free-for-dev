@@ -872,7 +872,6 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [UptimeRobot](https://uptimerobot.com/) - Free uptime monitoring for hobby projects. Includes 50 monitors with 5-minute check intervals, supports HTTP, ping, port, and keyword monitoring.
   * [Pingaroo](https://pingaroo.dev/) - 1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed.
   * [ViewMend](https://viewmend.com/) - Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed.
-  
 
 **[⬆️ Back to Top](#table-of-contents)**
 
