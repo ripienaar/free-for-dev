@@ -858,6 +858,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [skylight.io](https://www.skylight.io/) - Free for first 100,000 requests (Rails only)
   * [statuscake.com](https://www.statuscake.com/) - Website monitoring, unlimited tests free with limitations
   * [statusgator.com](https://statusgator.com/) - Status page monitoring, 3 monitors free
+  * [StatusDrift](https://statusdrift.com/) — Uptime monitoring (HTTP/HTTPS, TCP, Ping, Cron/Heartbeat) with 10 free monitors at 5-minute intervals, 1 public status page (up to 100 subscribers), 90-day retention, REST API access, and Email/Slack/Webhook alerts.
   * [superlog.sh](https://superlog.sh/) - Open-source OpenTelemetry observability (traces, logs, and metrics) with AI-agent incident investigation. The free tier includes 1M spans, 5M logs, and 10M metric points per month with 30-day retention, no credit card required. Fully open-source and self-hostable.
   * [SweetUptime](https://dicloud.net/sweetuptime-server-uptime-monitoring/) - Server monitoring, uptime monitoring, DNS & domain monitoring. Monitor 10 server, 10 uptime, and 10 domain for free.
   * [syagent.com](https://syagent.com/) - Noncommercial free server monitoring service, alerts and metrics.
@@ -871,6 +872,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [UptimeRobot](https://uptimerobot.com/) - Free uptime monitoring for hobby projects. Includes 50 monitors with 5-minute check intervals, supports HTTP, ping, port, and keyword monitoring.
   * [Pingaroo](https://pingaroo.dev/) - 1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed.
   * [ViewMend](https://viewmend.com/) - Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed.
+  
 
 **[⬆️ Back to Top](#table-of-contents)**
 
