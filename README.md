@@ -1619,7 +1619,7 @@ Update Time, five active automations, webhooks.
 **[⬆️ Back to Top](#table-of-contents)**
 
 ## Analytics, Events and Statistics
-
+  * [A7s](https://a7s.ai/) - Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, and a remote MCP server. Free tier includes 5 sites, 100k monthly human pageviews, unbilled AI traffic and custom events, and forever daily totals.
   * [amplitude.com](https://amplitude.com/) - 1 million monthly events, up to 2 apps
   * [AppFit](https://appfit.io) - AppFit is a comprehensive analytics and product management tool designed to facilitate seamless, cross-platform management of analytics and product updates. Free plan includes 10,000 events per month, product journal and weekly insights.
   * [Aptabase](https://aptabase.com) - Open Source, Privacy-Friendly, and Simple Analytics for Mobile and Desktop Apps. SDKs for Swift, Kotlin, React Native, Flutter, Electron, and many others. Free for up to 20,000 events per month.
