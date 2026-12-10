@@ -756,6 +756,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [textbee.dev](https://textbee.dev) - Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. Free to send and receive up to 300 messages per month.
   * [webpushr](https://www.webpushr.com/) - Web Push Notifications - Free for upto 10k subscribers, unlimited push notifications, in-browser messaging
   * [vask](https://vask.dev) - Realtime messaging service, Pusher-compatible. Dev tier is limited to local development only and free with 100 concurrent connections, 1,000,000 broadcasts/month, unlimited client events, 32kb message size.
+  * [VirtualSMS](https://virtualsms.pages.dev) - Free virtual phone numbers that receive SMS online. Verification codes from Google, Telegram, WhatsApp, Uber and 100+ services every five minutes across 8 countries. No signup, no app.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
@@ -1830,3 +1831,4 @@ Update Time, five active automations, webhooks.
   * [VPS Snaps](https://vpssnaps.com) - Automated server backups and snapshots across 8 cloud providers, stored in your own bucket or Google Drive. Free plan: 1 server, daily backups, no credit card.
 
 **[⬆️ Back to Top](#table-of-contents)**
+
