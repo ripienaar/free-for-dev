@@ -29,6 +29,8 @@
    * Services that are verbatim copy pastes of others while adding no value
    * Fake / Temporary / Ephemeral email generators, we have enough of those
    * Sites that are purely client-side or purely in-brower
+   * Web site orientated monitoring tools - HTTP(s), ping, certificate -
+     there are just too many of these and more will not add value
 -->
 
 ## Requirements
