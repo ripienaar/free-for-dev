@@ -981,6 +981,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [Maileroo](https://maileroo.com) - SMTP relay and email API for developers. 5,000 emails per month, unlimited domains, free email verification, blacklist monitoring, mail tester and more.
   * [mailcatcher.me](https://mailcatcher.me/) - Catches mail and serves it through a web interface.
   * [mailchannels.com](https://www.mailchannels.com) - Email API with REST API and SMTP integrations, free for upto 3,000 emails/month.
+  * [MailDoctor](https://maildoctor.dev/) - Checks a domain's SPF, DKIM, DMARC and blocklists and gives the exact DNS records to fix it. Free, no sign-up checks in the browser, with curl, a JSON API and an MCP server.
   * [UserCheck](https://www.usercheck.com) - Prevent users to sign up with temporary email addresses, 120 requests/hour (~86,400 per month)
   * [Maildroppa](https://maildroppa.com) - Up to 100 subscribers and unlimited emails as well as automations for free.
   * [MailerLite.com](https://www.mailerlite.com) - 1,000 subscribers/month, 12,000 emails/month free
