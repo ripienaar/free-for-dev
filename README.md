@@ -379,6 +379,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [Zuplo](https://zuplo.com/) - Free API Management platform to design, build, and deploy APIs to the Edge. Add API Key authentication, rate limiting, developer documentation and Monetization to any API in minutes. OpenAPI-native and fully-programmable with web standard apis & Typescript. The free plan offers up to 10 projects, unlimited production edge environments, 1M monthly requests, and 10GB egress.
   * [Metashot](https://metashot.io) — Open Graph (OG) social preview image generation API. Generate dynamic 1200×630 images for Twitter, LinkedIn and Facebook via URL params, edge-cached on Cloudflare Workers. Free tier: 1,000 renders/month. Paid plans from $12/month.
   * [Tinyfish](https://www.tinyfish.ai) - Free web search and fetch API with rate limits.
+  * [AI Perks Radar](https://aiperksradar.com/) — tracks 50 AI companies across 108 official pricing & docs pages for no-card free APIs, student/startup grants, discontinued promo replacements, and includes a client-side .ics anti-renewal reminder calculator (no login required, official https:// sources only).
 
 **[⬆️ Back to Top](#table-of-contents)**
 
@@ -1830,5 +1831,5 @@ Update Time, five active automations, webhooks.
   * [SimpleRestore](https://simplerestore.io) - Hassle-free MySQL backup restoration. Restore MySQL backups to any remote database without code or a server.
   * [SnapShooter](https://snapshooter.com/) - Backup solution for DigitalOcean, AWS, LightSail, Hetzner, and Exoscale, with support for direct database, file system and application backups to s3 based storage. Provides a free plan with daily backups for one resource.
   * [VPS Snaps](https://vpssnaps.com) - Automated server backups and snapshots across 8 cloud providers, stored in your own bucket or Google Drive. Free plan: 1 server, daily backups, no credit card.
-
+  *  [AI Perks Radar](https://aiperksradar.com/) — tracks 50 AI companies across 108 official pricing & docs pages for no-card free APIs, student/startup grants, discontinued promo replacements, and includes a client-side .ics anti-renewal reminder calculator (no login required, official https:// sources only).
 **[⬆️ Back to Top](#table-of-contents)**
