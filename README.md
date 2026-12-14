@@ -1295,6 +1295,7 @@ Update Time, five active automations, webhooks.
 
 ## Domain
 
+  * [Cube Domains](https://cube.yt/) - Up to 25 free subdomains per account with customizable DNS records and free annual renewal.
   * [DigitalPlat](https://domain.digitalplat.org) - Free subdomains.
   * [DNSHE](https://www.dnshe.com/) - Free subdomain registration across multiple domain suffixes, with custom nameserver support.
   * [isroot.in](https://isroot.in) - Free isroot.in subdomains.
