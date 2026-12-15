@@ -1684,6 +1684,7 @@ Update Time, five active automations, webhooks.
 
 ## International Mobile Number Verification API and SDK
 
+  * [CheckThatPhone](https://checkthatphone.com) - Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file
   * [numverify](https://numverify.com/) - Global phone number validation and lookup JSON API. 100 API requests/month
   * [veriphone](https://veriphone.io/) - Global phone number verification in a free, fast, reliable JSON API. 1000 requests/month
 
