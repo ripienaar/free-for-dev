@@ -1518,6 +1518,7 @@ Update Time, five active automations, webhooks.
   * [Plasmic](https://www.plasmic.app/) - A fast, easy-to-use, robust web design tool and page builder that integrates into your codebase. Build responsive pages or complex components; optionally extend with code; and publish to production sites and apps.
   * [Proto.io](https://www.proto.io) - Create fully interactive UI prototypes without coding. The free tier is available when the free trial ends. The free tier includes one user, one project, five prototypes, 100MB of online storage, and a preview of the proto.io app.
   * [Quant Ux](https://quant-ux.com/) - Quant Ux is a prototyping and design tool. - It's completely free and also open source.
+  * [Raphael AI](https://raphael.app/) - Browser-based AI image and video generator with background removal, outpainting (uncrop), and image-to-image editing. Free tier includes unlimited standard-quality image generation and basic video generation without sign-up (free images include a watermark; paid plans add watermark removal and priority queue).
   * [Shadcn Studio](https://shadcnstudio.com/theme-editor) - Preview your theme changes across different components and layouts.
   * [Canva](https://www.canva.com/mockups/) - Create product mockups, 200 free mockups.
   * [SVGicons.com](https://svgicons.com/) - Free search engine for 312K+ open-source SVG icons with ready-to-use SVG, React, Vue, HTML, and CSS code.
