@@ -1825,6 +1825,7 @@ Update Time, five active automations, webhooks.
   * [RustDesk](https://rustdesk.com/) - Open source virtual/remote desktop infrastructure for everyone!
   * [StarDesk](https://www.stardesk.net) - Free remote desktop for work and gaming with 4K HDR/144fps streaming across Windows, macOS, iOS, and Android.
   * [DeviceView](https://deviceview.ai) - Unattended remote view and control for Android, iOS, Windows, macOS and Linux (including Wayland) devices over peer-to-peer WebRTC, right from the browser, plus automations for self-healing fleets. Free for up to 5 devices.
+  * [Local Commander](https://localcmd.app/) - Use ChatGPT or Claude from your browser or phone to work with files and execute commands on your own computers. Connect up to 5 computers for free, with 12,000 monthly calls.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
