@@ -975,6 +975,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [EmailQo Email Infrastructure Grader](https://emailqo.com/email-grader) - Free email infrastructure grader that checks SPF, DKIM, DMARC and mail server configuration. Scores any domain out of 100. No signup required.
   * [EmailOctopus](https://emailoctopus.com) - Up to 2,500 subscribers and 10,000 emails per month free
   * [Emailvalidation.io](https://emailvalidation.io) - 100 free email verifications per month
+  * [EmailValidly](https://www.emailvalidly.com/) is an email verification and deliverability platform built by an ex-Spamhaus engineer. It checks whether email addresses can receive mail without actually sending a message, and offers diagnostics for domain reputation and email authentication. Free tier: 5 single-email checks and 10 bulk checks per day.
   * [Emitlo](https://emitlo.com) - free 12,000 emails/month, Email API and SMTP, SPF/DKIM/DMARC support, No Credit Cards are required.
   * [EtherealMail](https://ethereal.email) - Ethereal is a fake SMTP service, mainly aimed at Nodemailer and EmailEngine users (but not limited to). It's an entirely free anti-transactional email service where messages never get delivered.
   * [FlatInbox](https://flatinbox.com) - Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team members, addresses and domains. No credit card required.
