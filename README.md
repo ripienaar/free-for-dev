@@ -1848,3 +1848,4 @@ Update Time, five active automations, webhooks.
   * [VPS Snaps](https://vpssnaps.com) - Automated server backups and snapshots across 8 cloud providers, stored in your own bucket or Google Drive. Free plan: 1 server, daily backups, no credit card.
 
 **[⬆️ Back to Top](#table-of-contents)**
+- [Line Number Adder — Linecounter · Line Number Adder](https://linecounter.org/tools/line-number-adder) - Linecounter: Linecounter · Line Number Adder — Linecounter is a free online tool at linecounter.org.
