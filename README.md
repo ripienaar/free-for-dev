@@ -90,7 +90,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
     * [Google Colab](https://colab.research.google.com/) - Free Jupyter Notebooks development environment.
     * [Kaggle](https://www.kaggle.com/) - Jupyter Notebooks with 4 CPU cores and 30 GB RAM computational environment without any weekly usage limits. With Phone number verification, 1 Nvidia Tesla P100 GPU or 2x Nvidia Tesla T4 GPU can be added with a usage limit of 30 GPU hours/week for free. With Identity verification - 1 TPU v3-8 with 96 CPU cores and 330 GB RAM is available with a usage limit of 20 hours/week for free. Check [Technical Specifications](https://www.kaggle.com/docs/notebooks#technical-specifications) for more details.
     * [ChromeRemoteDesktop](https://remotedesktop.google.com/) - Free remote desktop app with practically no limit on the number of devices, owned by Google, so needs a Google account.
-    * [Google AI Studio](https://aistudio.google.com/) - Get free access to Gemini 2.5 Flash, Gemini 2.0 Flash, Gemini 1.5 Flash, and Gemma 2 models. The free tier for Gemini 2.5 Flash offers 15 requests per minute, 1,500 requests per day, and a 1 million token context window.
+    * [Google AI Studio](https://aistudio.google.com/) - Free access to a selection of Gemini and Gemma models, subject to daily and per-minute rate limits.
     * Full, detailed list - https://cloud.google.com/free
 
   * [Amazon Web Services](https://aws.amazon.com)
