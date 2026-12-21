@@ -509,7 +509,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 * [Metalama](https://www.postsharp.net/metalama) - A C#-specific tool that generates boilerplate code on the fly during compilation to keep source code clean. It is free for open-source projects; its commercial-friendly free tier includes up to three aspects.
 * [Supermaven](https://www.supermaven.com/) - A high-speed AI code completion plugin for VS Code, JetBrains, and Neovim. The free tier provides unlimited inline completions with a focus on ultra-low latency.
 * [v0](https://v0.app/) - Created by Vercel, v0 generates copy-and-paste friendly React code using shadcn/ui and Tailwind CSS. The free plan includes 7 messages per day, Design Mode and GitHub sync.
-*[Arena](https://arena.ai/) - Here you can access multiple AI models from OpenAI, Google, and many more . There is a Agent mode also where you will get a AI agent which can perform tasks and code for you 
+* [Arena](https://arena.ai/) - It offers free access to top text, code, image, and models side by side, browse public leaderboards, and use Agent Mode with built-in coding tools to build websites and apps no subscription required.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
