@@ -676,6 +676,8 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 **[⬆️ Back to Top](#table-of-contents)**
 
+  * [Xcelcor](https://xcelcor.com) - Free security news and no-sign-up checks: scam alerts, data breaches, exploited flaws, FTC-backed phone lookups, website checks and SPF/DKIM/DMARC email grading. Also a free read-only REST API and MCP server.
+
 ## Authentication, Authorization, and User Management
 
   * [360username](https://360username.com/) - A free tool to search a username across 90+ social platforms to find matching profiles.
