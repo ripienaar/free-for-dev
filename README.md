@@ -1201,6 +1201,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [velixir](https://velixir.net/) - EU-hosted PaaS that builds web apps from source in any language (Node.js, Python, Go, Ruby, PHP, Java, Elixir, Rust, .NET and more), no Dockerfile needed. The free tier includes one app (0.25 vCPU, 256 MB RAM) that sleeps when idle, custom domains with TLS, and no credit card.
   * [WunderGraph](https://cloud.wundergraph.com) - An open-source platform that allows you to  quickly build, ship and manage modern APIs. Built-in CI/CD, GitHub integration, and automatic HTTPS. Up to 3 projects, 1GB egress, 300 minutes of build time per month on the [free plan](https://wundergraph.com/pricing)
   * [YepCode](https://yepcode.io) - All-in-one platform to connect APIs and services in a serverless environment. It brings all the agility and benefits of NoCode tools but with all the power of using programming languages. The free tier includes [1.000 yeps](https://yepcode.io/pricing/).
+  * [ZexaHosting](https://zexahost.org) - Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage, perfect for a simple bot. If we see interest, we will release paid plans as well. One app per user, suspended after 7 days turned off.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
