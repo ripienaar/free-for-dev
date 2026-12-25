@@ -404,6 +404,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 ## Tools for Teams and Collaboration
 
   * [3Cols](https://3cols.com/) - A free cloud-based code snippet manager for personal and collaborative code.
+  * [AskOnTap](https://askontap.com) - Free AI support agent and live chat widget for SaaS websites. Learns your docs with one-line setup, no credit card.
   * [BookmarkOS.com](https://bookmarkos.com) - Free all-on-one bookmark manager, tab manager, and task manager in a customizable online desktop with folder collaboration.
   * [Braid](https://www.braidchat.com/) - Chat app designed for teams. Free for public access group, unlimited users, history, and integrations. also, it provides a self-hostable open-source version.
   * [Calendly](https://calendly.com) - Calendly is the tool for connecting and scheduling meetings. The free plan provides 1 Calendar connection per user and Unlimited sessions. Desktop and Mobile apps are also offered.
