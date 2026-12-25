@@ -389,6 +389,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 **[⬆️ Back to Top](#table-of-contents)**
 
+* [TradeMesh MCP & REST API](https://trademesh-mcp-api-production.up.railway.app/docs) - Free tier REST & Streamable HTTP MCP API (no key required) for LLM token FinOps, MoR fee comparison, SaaS unit economics, prompt-injection auditing, and e-commerce calculators.
 ## Artifact Repos
 
   * [Gemfury](https://gemfury.com) - Private and public artifact repos for Maven, PyPi, NPM, Go Module, Nuget, APT, and RPM repositories. Free for public projects.
