@@ -1689,7 +1689,7 @@ Update Time, five active automations, webhooks.
   * [TrackWith Dicloud](https://dicloud.net/trackwith-privacy-focused-analytics/) - Free lightweight privacy-focused alternative to Google Analytics. Unlimited pageviews, unlimited visitor, unlimited page heatmaps & goal tracking. Free for up to 3 domains and 600 session replay per domain.
   * [TruVisits](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention.
   * [Umami](https://umami.is/) - Simple, fast, privacy-focused, open-source alternative to Google Analytics.
-
+  * [Vortex Zero Analytics](https://vortexzero.com/analytics) - Cookie-free web analytics (2 KB script) with an on-site floating dashboard overlay, real-user Core Web Vitals (LCP/CLS), AI search referrer tracking, rage-click detection, frontend JS error tracking with stack traces, and MCP support. Free up to 100,000 events/month per site, 90-day data retention, unlimited sites, no account or credit card required.
 **[⬆️ Back to Top](#table-of-contents)**
 
 ## Visitor Session Recording
