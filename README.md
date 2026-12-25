@@ -1457,6 +1457,7 @@ Update Time, five active automations, webhooks.
   * [zenhub.com](https://www.zenhub.com) - The only project management solution inside GitHub. Free for public repos, OSS, and nonprofit organizations
   * [zenkit.com](https://zenkit.com) - Project management and collaboration tool. Free for up to 5 members, 5 GB attachments.
   * [Zube](https://zube.io) - Project management with free plan for 4 Projects & 4 users. GitHub integration is available.
+  * [Lemongraph](https://www.lemongraph.dev/) - Personal task manager and meeting point for daily priorities and AI agents over MCP. Free plan includes tasks from conversations, daily priorities, 3 integrations and 50 file drops/month.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
