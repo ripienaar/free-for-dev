@@ -1570,7 +1570,7 @@ Update Time, five active automations, webhooks.
   * [AdminMart](https://adminmart.com/) - High-Quality Free and Premium Admin Dashboard and Website Templates created with Angular, Bootstrap, React, VueJs, NextJS, and NuxtJS!
 
 **[⬆️ Back to Top](#table-of-contents)**
-
+- [svgdiagram.ai](https://svgdiagram.ai/) — Free open-source browser studio and local CLI/MCP server with 1,073 editable SVG diagram templates in 15 languages; unlimited manual editing and SVG/PNG exports with no sign-in required.
 ## Data Visualization on Maps
 
   * [Clockwork Micro](https://clockworkmicro.com/) - Map tools that work like clockwork. Fifty thousand free monthly queries (map tiles, db2vector, elevation).
