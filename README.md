@@ -1822,7 +1822,7 @@ Update Time, five active automations, webhooks.
   * [cron-job.org](https://cron-job.org) - Online cronjobs service. Unlimited jobs are free of charge.
   * [Cronhooks](https://cronhooks.io/) - Schedule on-time or recurring webhooks. The free plan allows 5 ad-hoc schedules.
   * [FOSSA](https://fossa.com/) - Scalable, end-to-end management for third-party code, license compliance and vulnerabilities.
-  * [Glidepath](https://github.com/Treamz/glidepath) - macOS computer-use agent, open source (MIT, Swift): it drives the Mac for you (clicks, typing, screenshots) and exposes MCP tools. Free and open source.
+  * [Glidepath](https://treamz.me/blog/glidepath-computer-use-agent) - macOS computer-use agent, open source (MIT, Swift): it drives the Mac for you (clicks, typing, screenshots) and exposes MCP tools. Free and open source. [#opensource](https://github.com/Treamz/glidepath)
   * [Hook Relay](https://www.hookrelay.dev/) - Add webhook support to your app without the hassles: done-for-you queueing, retries with backoff, and logging. The free plan has 100 deliveries per day, 14-day retention, and 3 hook endpoints.
   * [newreleases.io](https://newreleases.io/) - Receive notifications on email, Slack, Telegram, Discord, and custom webhooks for new releases from GitHub, GitLab, Bitbucket, Python PyPI, Java Maven, Node.js NPM, Node.js Yarn, Ruby Gems, PHP Packagist, .NET NuGet, Rust Cargo and Docker Hub.
   * [PDFMonkey](https://www.pdfmonkey.io/) - Manage PDF templates in a dashboard, call the API with dynamic data, and download your PDF. Offers 20 free documents per month.
