@@ -1595,6 +1595,7 @@ Update Time, five active automations, webhooks.
   * [opengeocoding.com](https://opengeocoding.com) - Source-available geocoder in Rust: address search, autocomplete and reverse geocoding on open data. Self-host it or use the hosted API. Fifty thousand free queries/month.
   * [osmnames](https://osmnames.org/) - Geocoding, search results ranked by the popularity of related Wikipedia page.
   * [positionstack](https://positionstack.com/) - Free geocoding for global places and coordinates. 25,000 Requests per month for personal use.
+  * [routeforge.eu](https://routeforge.eu/) - Routing API for Europe with truck routes, tolls, route optimisation (VRP), matrix, isochrones and geocoding. 10,000 Basic and 500 Pro requests free every month, no card needed.
   * [stadiamaps.com](https://stadiamaps.com/) - Map tiles, routing, navigation, and other geospatial APIs. 200,000 free credits/month for non-commercial usage and testing.
   * [SqlInt](https://sqlint.com) — In-browser SQL workspace with free tools including a JOIN visualizer, SQL formatter, CSV/JSON to SQL converters, and practice questions with no account or credit card required.
   * [WayMatrix](https://www.waymatrix.io) - Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers 25,000 elements a month with no card required.
