@@ -1329,6 +1329,7 @@ Update Time, five active automations, webhooks.
   * [DNSHE](https://www.dnshe.com/) - Free subdomain registration across multiple domain suffixes, with custom nameserver support.
   * [isroot.in](https://isroot.in) - Free isroot.in subdomains.
   * [pp.ua](https://nic.ua/) - Free pp.ua subdomains.
+  * [is-an.ai](https://is-an.ai) - Free .is-an.ai subdomains for your projects.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
