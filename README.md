@@ -1271,6 +1271,7 @@ Update Time, five active automations, webhooks.
   * [Bubble](https://bubble.io/) - Visual programming to build web and mobile apps without code, free with Bubble branding.
   * [dAppling Network](https://www.dappling.network/) - Decentralized web hosting platform for Web3 frontends focusing on increasing uptime and security and providing an additional access point for users.
   * [DigitalOcean](https://www.digitalocean.com/pricing) - Build and deploy three static sites for free on the App Platform Starter tier.
+  * [Duomika](https://duomika.com) - 100% ad-free HTML5/WebGL browser game, interactive simulation, and micro-app hosting via browser upload, CLI (`npx duomika deploy`), or Remote MCP (`https://duomika.com/api/mcp`) with isolated cross-origin sandboxing, up to 20 MB `.zip` bundles, global CDN caching, and instant leaderboards.
   * [FreeFlarum](https://freeflarum.com/) - Community-powered free Flarum hosting for up to 250 users (donate to remove the watermark from the footer).
   * [Harvis.dev](https://harvis.dev) - Static site hosting via CLI (`npx harvis`) with no config files or build step. Includes free subdomain, free form submissions collections, GitHub Actions integration, CloudFlare CDN, free SSL.
   * [Koyeb](https://www.koyeb.com/) - Serverless platform with a free Hobby plan providing 550 free compute hours/month (512 MB RAM Free tier), 1 free PostgreSQL database, and custom domain SSL.
