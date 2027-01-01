@@ -1294,6 +1294,7 @@ Update Time, five active automations, webhooks.
   * [Vercel](https://vercel.com/) - Build, deploy, and host web apps with free SSL, global CDN, and unique Preview URLs each time you `git push`. Perfect for Next.js and other Static Site Generators.
   * [Versoly](https://versoly.com/) - SaaS-focused website builder - unlimited websites, 70+ blocks, five templates, custom CSS, favicon, SEO and forms. No custom domain.
 * [Stormkit](https://www.stormkit.io) - Self-hostable Vercel alternative for building, hosting, and deploying modern frontend and JavaScript applications. Free plan includes 1 app, 50 GB bandwidth, unlimited custom domains, and free SSL.
+* [Ocaq](https://ocaq.dev) — Cloud deployment platform for static sites, web apps, backends, and Docker. Free tier includes 5 projects, 20 deployments, 25 GB bandwidth/month, up to 5 custom domains, 2 extra teams, 1 mock API, `*.ocaq.dev` subdomains, and automatic TLS/SSL.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
