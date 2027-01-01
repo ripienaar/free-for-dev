@@ -1472,6 +1472,7 @@ Update Time, five active automations, webhooks.
   * [Lemongraph](https://www.lemongraph.dev/) - Personal task manager and meeting point for daily priorities and AI agents over MCP. Free plan includes tasks from conversations, daily priorities, 3 integrations and 50 file drops/month.
 
 **[⬆️ Back to Top](#table-of-contents)**
+  * [Feedvote](https://feedvote.app) - Public feedback boards, roadmaps, and changelogs with 2-way GitHub/Linear/Jira sync. Free tier includes public board, roadmap, changelog, and RSS; free Business plan for 500+ star open-source repos.
 
 ## Storage and Media Processing
 
