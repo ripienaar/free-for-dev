@@ -1798,7 +1798,8 @@ Update Time, five active automations, webhooks.
   * [localscreenshot](https://localscreenshot.com) - Screenshot API that turns any public page into an image or a PDF, from 227 countries, with cookie banners, ads and chat widgets hidden. Also runs as an MCP server, so AI agents take screenshots on their own. Free plan includes 50 screenshots every month, no card required.
   * [Shotlane](https://shotlane.dev) - Screenshots, clean Markdown and PDFs of any web page, rendered in current Chrome. Hide cookie banners, ads and other popups and many more options. A free account gives you 100 credits per month, no card required.
   * [ScreenshotEngine](https://www.screenshotengine.com) - A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per month at 5 requests/minute, no card required.
-
+  * [ScreenshotRun.com](https://screenshotrun.com) - An API for taking screenshots that lets you convert any web page into images in several formats. You can also take screenshots for AI agents using access via the MCP server. The service provides 200 free screenshots each month.
+    
 **[⬆️ Back to Top](#table-of-contents)**
 
 ## Flutter Related and Building IOS Apps without Mac
